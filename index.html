@@ -1,213 +1,209 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Hadassah Mol Raju — AI/ML Engineer, Python Developer and Full-Stack Developer portfolio." />
-  <title>Hadassah Mol Raju | AI/ML Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Hadassah Mol Raju — AI/ML Engineer, Python Developer and Full-Stack Developer portfolio." name="description"/>
+<title>Hadassah Mol Raju | AI/ML Engineer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
 </head>
 <body>
-  <div class="cursor-glow"></div>
-  <header class="nav">
-    <a class="brand" href="#home"><span>H</span> Hadassah.</a>
-    <button class="menu" aria-label="Toggle menu">☰</button>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-    <section id="home" class="hero">
-      <div class="hero-copy reveal">
-        <p class="eyebrow">AI • MACHINE LEARNING • SOFTWARE ENGINEERING</p>
-        <h1>Building <span>intelligent</span> software for real-world problems.</h1>
-        <p class="lead">I'm Hadassah Mol Raju, an M.Tech Computer Science graduate focused on Artificial Intelligence, Machine Learning, Deep Learning and full-stack development.</p>
-        <div class="actions">
-          <a class="btn primary" href="#projects">Explore my work ↗</a>
-          <a class="btn ghost" href="hadassah.pdf" download>Download Resume ↓</a>
-        </div>
-        <div class="socials">
-          <a href="https://github.com/HADASSAHMOL2024" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://linkedin.com/in/hadassah-mol-26525b194" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="mailto:molhadassah@gmail.com">Email</a>
-        </div>
-      </div>
-      <div class="hero-card reveal">
-        <div class="orb"></div>
-        <div class="code-window">
-          <div class="dots"><i></i><i></i><i></i></div>
-          <pre><code><span>class</span> Hadassah:
-    role = <em>"AI / ML Engineer"</em>
-
-    skills = [
-      <em>"Python"</em>,
-      <em>"PyTorch"</em>,
-      <em>"Django"</em>,
-      <em>"AWS"</em>,
-      <em>"Computer Vision"</em>
-    ]
-
-    mission = <em>"Build. Learn. Solve."</em></code></pre>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section about">
-      <div class="section-head reveal">
-        <p class="eyebrow">01 — ABOUT</p>
-        <h2>Curious by nature.<br><span>Technical by craft.</span></h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>I work across AI/ML and software engineering, with hands-on experience building applications and research-oriented systems using Python, PyTorch, Django, Laravel, React and AWS.</p>
-          <p>My projects span model compression and mixed-precision quantization, IoT-based monitoring, NLP, data science and full-stack development. I enjoy turning technical ideas into practical software.</p>
-        </div>
-        <div class="stats reveal">
-          <div><strong>M.Tech</strong><span>AI & Software Engineering</span></div>
-          <div><strong>AI/ML</strong><span>Deep Learning & Computer Vision</span></div>
-          <div><strong>Full Stack</strong><span>Django • Laravel • React</span></div>
-          <div><strong>Cloud</strong><span>AWS EC2 • AWS IoT Core</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section">
-      <div class="section-head reveal">
-        <p class="eyebrow">02 — TOOLKIT</p>
-        <h2>Technologies I <span>work with.</span></h2>
-      </div>
-      <div class="skills-grid reveal">
-        <div class="skill-card"><b>Languages</b><p>Python · JavaScript · PHP · C</p></div>
-        <div class="skill-card"><b>AI / ML</b><p>Machine Learning · Deep Learning · Computer Vision · NLP</p></div>
-        <div class="skill-card"><b>Frameworks</b><p>PyTorch · Django · Laravel · React.js</p></div>
-        <div class="skill-card"><b>Data</b><p>NumPy · Pandas · Scikit-learn · MySQL · SQLite</p></div>
-        <div class="skill-card"><b>Cloud & IoT</b><p>AWS EC2 · AWS IoT Core · MQTT · ESP32</p></div>
-        <div class="skill-card"><b>Engineering</b><p>REST APIs · Git · GitHub · Jira · Figma · SDLC</p></div>
-      </div>
-    </section>
-
-    <section id="projects" class="section projects">
-      <div class="section-head reveal">
-        <p class="eyebrow">03 — SELECTED WORK</p>
-        <h2>Projects that turn ideas<br>into <span>working systems.</span></h2>
-      </div>
-
-      <article class="project featured reveal">
-        <div class="project-number">01</div>
-        <div class="project-content">
-          <p class="tag">AI / MODEL COMPRESSION</p>
-          <h3>Post-Training Mixed Precision Quantization</h3>
-          <p>Developed a post-training mixed precision quantization framework using dynamic attention-aware bit allocation to compress deep learning models. Implemented channel-wise importance estimation and adaptive bit-width allocation while maintaining high accuracy.</p>
-          <div class="chips"><span>Python</span><span>PyTorch</span><span>NumPy</span><span>Deep Learning</span><span>Model Compression</span></div>
-        </div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project-number">02</div>
-        <div class="project-content">
-          <p class="tag">IoT / CLOUD</p>
-          <h3>FarmShield</h3>
-          <p>IoT-based agricultural storage monitoring system integrating CO₂, temperature and humidity sensors, cloud connectivity, real-time monitoring dashboards and alerts to help reduce crop spoilage.</p>
-          <div class="chips"><span>ESP32</span><span>Flask</span><span>React</span><span>AWS IoT Core</span><span>MQTT</span></div>
-        </div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project-number">03</div>
-        <div class="project-content">
-          <p class="tag">AUTOMATION / PYTHON</p>
-          <h3>Automatic Question Paper Generation</h3>
-          <p>Desktop application that generates structured question papers automatically using predefined criteria and database-driven question selection.</p>
-          <div class="chips"><span>Python</span><span>SQLite</span></div>
-        </div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project-number">04</div>
-        <div class="project-content">
-          <p class="tag">NLP / MACHINE LEARNING</p>
-          <h3>Language Translator System</h3>
-          <p>Machine-learning-based language translation system designed for basic natural language processing and translation tasks.</p>
-          <div class="chips"><span>Python</span><span>Machine Learning</span><span>NLP</span></div>
-        </div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project-number">05</div>
-        <div class="project-content">
-          <p class="tag">DATA SCIENCE</p>
-          <h3>Clustering & Classification Analysis</h3>
-          <p>Applied Hierarchical Clustering and Linear Discriminant Analysis to real-world datasets, using preprocessing and feature analysis to improve classification performance.</p>
-          <div class="chips"><span>Python</span><span>Scikit-learn</span><span>Pandas</span></div>
-        </div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project-number">06</div>
-        <div class="project-content">
-          <p class="tag">WEB DEVELOPMENT</p>
-          <h3>QR Code Generator</h3>
-          <p>Web-based QR Code Generator supporting dynamic user input and real-time QR generation.</p>
-          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span></div>
-        </div>
-      </article>
-    </section>
-
-    <section id="experience" class="section">
-      <div class="section-head reveal">
-        <p class="eyebrow">04 — EXPERIENCE</p>
-        <h2>Where I've <span>worked.</span></h2>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <span class="date">May 2025 — Aug 2025</span>
-          <div><h3>Junior R&D Engineer</h3><p class="company">SMACON Technologies</p>
-          <p>Developed modules for a Laravel-based canteen management system; researched biometric fingerprint authentication; explored Microsoft Power Automate, Planner, SharePoint and Teams for workflow automation; and collaborated on testing, debugging, documentation and Git-based version control.</p></div>
-        </div>
-        <div class="timeline-item reveal">
-          <span class="date">Dec 2021 — Apr 2022</span>
-          <div><h3>Full Stack Development Trainee</h3><p class="company">DevTown</p>
-          <p>Developed responsive web applications using HTML, CSS, JavaScript, Python and Django, while building mini full-stack projects with REST APIs and database integration.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section education">
-      <div class="section-head reveal">
-        <p class="eyebrow">05 — EDUCATION</p>
-        <h2>Learning that shaped<br>my <span>technical foundation.</span></h2>
-      </div>
-      <div class="edu-grid reveal">
-        <div class="edu-card"><span>2024 — 2026</span><h3>M.Tech in Computer Science</h3><p>Artificial Intelligence & Software Engineering</p><b>CUSAT · CGPA 7.76</b></div>
-        <div class="edu-card"><span>2019 — 2023</span><h3>B.Tech in Computer Science</h3><p>Computer Science Engineering</p><b>Thejus Engineering College · CGPA 6.80</b></div>
-        <div class="edu-card"><span>Oct 2023 — May 2024</span><h3>Django Full Stack Development</h3><p>Python, Django, HTML, CSS, JavaScript, MySQL, REST APIs, authentication and deployment.</p><b>Certification</b></div>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact">
-      <div class="contact-box reveal">
-        <p class="eyebrow">06 — LET'S CONNECT</p>
-        <h2>Have a role, project,<br>or idea? <span>Let's talk.</span></h2>
-        <p>I'm open to opportunities involving AI/ML, Python development, R&D and full-stack software development.</p>
-        <a class="btn primary" href="mailto:molhadassah@gmail.com">molhadassah@gmail.com ↗</a>
-        <div class="contact-links">
-          <a href="tel:+919037479476">+91 9037479476</a>
-          <a href="https://github.com/HADASSAHMOL2024" target="_blank">GitHub ↗</a>
-          <a href="https://linkedin.com/in/hadassah-mol-26525b194" target="_blank">LinkedIn ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer><span>© 2026 Hadassah Mol Raju</span><!--<span>Built with HTML · CSS · JavaScript</span>--></footer>
-  <script src="script.js"></script>
+<div class="cursor-glow"></div>
+<div class="cursor-ai" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="nav">
+<a class="brand" href="#home"><span>H</span> Hadassah.</a>
+<button aria-controls="main-nav" aria-expanded="false" aria-label="Toggle menu" class="menu">☰</button>
+<nav id="main-nav">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</nav>
+<div aria-hidden="true" class="progress"></div></header>
+<main>
+<section class="hero" id="home">
+<div class="hero-copy reveal">
+<p class="eyebrow">AI / ML ENGINEER • PYTHON • FULL STACK</p>
+<h1>Ideas into<br/><span>intelligence.</span><br/>Code into impact.</h1>
+<p class="lead">I'm Hadassah Mol Raju, an M.Tech Computer Science graduate building practical AI systems, computer vision applications and full-stack software.</p>
+<div class="actions">
+<a class="btn primary" href="#projects">Explore my work ↗</a>
+<a class="btn ghost" href="resume.pdf" download>Download Resume ↓</a>
+</div>
+<div class="socials">
+<a href="https://github.com/HADASSAHMOL2024" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a href="https://linkedin.com/in/hadassah-mol-26525b194" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a href="mailto:molhadassah@gmail.com">Email</a>
+</div>
+</div>
+<div class="hero-card reveal"><div class="visual-label"><span>●</span> INTELLIGENCE / IN MOTION</div><canvas aria-label="Interactive abstract particle sphere" height="620" id="sphere" width="620"></canvas><div class="visual-bottom"><span>01 / DIGITAL EXPLORATION</span><span>MOVE TO EXPLORE ↗</span></div></div>
+<div class="hero-index"><span>01 — INTRODUCTION</span><a href="#about">SCROLL TO DISCOVER ↓</a><span>THRISSUR / INDIA</span></div></section>
+<section class="section about" id="about">
+<div class="section-head reveal">
+<p class="eyebrow">01 — ABOUT</p>
+<h2>Curious by nature.<br/><span>Technical by craft.</span></h2>
+</div>
+<div class="about-grid">
+<div class="about-text reveal">
+<p>I work across AI/ML and software engineering, with hands-on experience building applications and research-oriented systems using Python, PyTorch, Django, Laravel, React and AWS.</p>
+<p>My projects span model compression and mixed-precision quantization, IoT-based monitoring, NLP, data science and full-stack development. I enjoy turning technical ideas into practical software.</p>
+</div>
+<div class="stats reveal">
+<div><strong>M.Tech</strong><span>AI &amp; Software Engineering</span></div>
+<div><strong>AI/ML</strong><span>Deep Learning &amp; Computer Vision</span></div>
+<div><strong>Full Stack</strong><span>Django • Laravel • React</span></div>
+<div><strong>Cloud</strong><span>AWS EC2 • AWS IoT Core</span></div>
+</div>
+</div>
+</section>
+<section class="section" id="skills">
+<div class="section-head reveal">
+<p class="eyebrow">02 — TOOLKIT</p>
+<h2>Technologies I <span>work with.</span></h2>
+</div>
+<div class="skills-grid reveal">
+<div class="skill-card"><b>Languages</b><p>Python · JavaScript · PHP · C</p></div>
+<div class="skill-card"><b>AI / ML</b><p>Machine Learning · Deep Learning · Computer Vision · NLP</p></div>
+<div class="skill-card"><b>Frameworks</b><p>PyTorch · Django · Laravel · React.js</p></div>
+<div class="skill-card"><b>Data</b><p>NumPy · Pandas · Scikit-learn · MySQL · SQLite</p></div>
+<div class="skill-card"><b>Cloud &amp; IoT</b><p>AWS EC2 · AWS IoT Core · MQTT · ESP32</p></div>
+<div class="skill-card"><b>Engineering</b><p>REST APIs · Git · GitHub · Jira · Figma · SDLC</p></div>
+</div>
+</section>
+<section class="section projects" id="projects">
+<div class="section-head reveal">
+<p class="eyebrow">03 — SELECTED WORK</p>
+<h2>Projects that turn ideas<br/>into <span>working systems.</span></h2>
+</div>
+<div class="project-toolbar"><p><strong id="project-count">9 projects</strong> <span>· Research, applications and live websites</span></p><div aria-label="Filter projects" class="filters" role="group"><button aria-pressed="true" data-filter="all" type="button">All</button><button aria-pressed="false" data-filter="ai" type="button">AI / ML</button><button aria-pressed="false" data-filter="web" type="button">Web &amp; Apps</button><button aria-pressed="false" data-filter="iot" type="button">IoT</button></div></div><div class="project-grid"><article class="project featured reveal" data-category="ai">
+<div class="project-number">01</div><div aria-hidden="true" class="project-art art-0"><svg viewbox="0 0 360 250"><g fill="none" stroke="currentColor"><rect height="120" rx="4" width="54" x="35" y="70"></rect><path d="M89 130h26"></path><rect height="96" rx="4" width="54" x="115" y="82"></rect><path d="M169 130h26"></path><rect height="72" rx="4" width="54" x="195" y="94"></rect><path d="M249 130h26"></path><rect height="48" rx="4" width="48" x="275" y="106"></rect></g></svg><span>PROJECT / 01</span></div>
+<div class="project-content">
+<p class="tag">AI / MODEL COMPRESSION</p>
+<h3>DAABQ — Dynamic Attention-Aware Bit Quantization</h3>
+<p>Developed a post-training mixed precision quantization framework using dynamic attention-aware bit allocation to compress deep learning models. Implemented channel-wise importance estimation and adaptive bit-width allocation while maintaining high accuracy.</p>
+<div class="chips"><span>Python</span><span>PyTorch</span><span>NumPy</span><span>Deep Learning</span><span>Model Compression</span></div>
+<div class="metrics"><div><strong>94.42%</strong><small>ResNet50 accuracy</small></div><div><strong>~4×</strong><small>Model size reduction</small></div><div><strong>6 / 7 / 8</strong><small>Adaptive bit widths</small></div></div><a class="project-link" href="https://github.com/HADASSAHMOL2024/DAABQ-Model-Compression" rel="noopener noreferrer" target="_blank">Research code ↗</a></div>
+</article><article class="project reveal" data-category="ai"><div class="project-number">02</div><div aria-hidden="true" class="project-art art-1"><svg viewbox="0 0 360 250"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M130 190L105 140 117 128 145 150 145 65 159 60 165 125 180 43 193 48 191 125 210 61 222 67 215 135 238 92 250 100 238 165 205 200Z"></path><path d="M270 85q45 40 0 80M283 70q65 55 0 110"></path></g></svg><span>PROJECT / 02</span></div><div class="project-content"><p class="tag">COMPUTER VISION / DESKTOP</p><h3>Hand Gesture Volume Control</h3><p>A real-time webcam-based application that recognizes hand gestures to control Windows audio. A closed fist mutes sound and an open palm restores it.</p><div class="chips"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>Pycaw</span></div></div></article><article class="project reveal" data-category="web"><div class="project-number">03</div><div aria-hidden="true" class="project-art art-2"><svg viewbox="0 0 360 250"><g fill="none" stroke="currentColor"><rect height="165" rx="12" width="200" x="78" y="42"></rect><path d="M78 82h200M100 112h155M100 140h155M100 168h155M150 85v108M205 85v108"></path><rect fill="currentColor" height="22" opacity=".4" width="48" x="153" y="115"></rect></g></svg><span>PROJECT / 03</span></div><div class="project-content"><p class="tag">FULL STACK / HEALTHCARE</p><h3>MediCare — Doctor Appointment Booking</h3><p>A Django application with patient registration, doctor profiles, available time slots, appointment booking and administrator approval.</p><div class="chips"><span>Python</span><span>Django</span><span>SQLite</span><span>HTML</span><span>CSS</span></div><a class="project-link" href="https://github.com/HADASSAHMOL2024/MediCare-Doctor-Appointment-System" rel="noopener noreferrer" target="_blank">Source code ↗</a></div></article><article class="project reveal" data-category="web"><div class="project-number">04</div><div aria-hidden="true" class="project-art art-3"><svg viewbox="0 0 360 250"><g fill="none" stroke="currentColor"><path d="M55 200V60L180 25 305 60V200M80 200V82L180 52 280 82V200M110 200V110L180 82 250 110V200"></path><path d="M55 200h250M140 200v-55h80v55"></path></g></svg><span>PROJECT / 04</span></div><div class="project-content"><p class="tag">WEB DEVELOPMENT / LIVE WEBSITE</p><h3>Promising Stage Craft</h3><p>A responsive event services website with a premium black-and-gold identity, animated sections, video gallery, chatbot and WhatsApp enquiries. Hosted on Cloudflare with Cloudinary media.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Cloudflare</span><span>Cloudinary</span></div><a class="project-link" href="https://promisingstagecraft.eventplan.workers.dev/" rel="noopener noreferrer" target="_blank">Visit live website ↗</a></div></article><article class="project reveal" data-category="iot">
+<div class="project-number">05</div><div aria-hidden="true" class="project-art art-4"><svg viewbox="0 0 360 250"><g fill="none" stroke="currentColor"><path d="M60 180Q100 100 180 180T300 180M180 180V75M180 125Q125 120 120 75Q175 75 180 125M180 105Q235 100 240 50Q185 50 180 105"></path><circle cx="180" cy="120" r="100" stroke-dasharray="4 8"></circle></g></svg><span>PROJECT / 05</span></div>
+<div class="project-content">
+<p class="tag">IoT / CLOUD</p>
+<h3>FarmShield</h3>
+<p>IoT-based agricultural storage monitoring system integrating CO₂, temperature and humidity sensors, cloud connectivity, real-time monitoring dashboards and alerts to help reduce crop spoilage.</p>
+<div class="chips"><span>ESP32</span><span>Flask</span><span>React</span><span>AWS IoT Core</span><span>MQTT</span></div>
+</div>
+</article><article class="project reveal" data-category="ai">
+<div class="project-number">06</div><div aria-hidden="true" class="project-art art-5"><svg viewbox="0 0 360 250"><g fill="none" stroke="currentColor"><rect height="80" rx="12" width="125" x="40" y="60"></rect><rect height="80" rx="12" width="125" x="195" y="110"></rect><path d="M95 155h70l-12-12m12 12-12 12M265 95h-70l12-12m-12 12 12 12"></path></g><g fill="currentColor" font-family="monospace" font-size="38"><text x="80" y="110">FR</text><text x="235" y="160">EN</text></g></svg><span>PROJECT / 06</span></div>
+<div class="project-content">
+<p class="tag">NLP / MACHINE LEARNING</p>
+<h3>Language Translator System</h3>
+<p>Machine-learning-based language translation system designed for basic natural language processing and translation tasks.</p>
+<div class="chips"><span>Python</span><span>Machine Learning</span><span>NLP</span></div>
+</div>
+</article><article class="project reveal" data-category="web">
+<div class="project-number">07</div><div aria-hidden="true" class="project-art art-6"><svg viewbox="0 0 360 250"><g fill="none" stroke="currentColor"><rect height="180" rx="6" width="130" x="115" y="35"></rect><path d="M140 65h80M140 100h80M140 130h80M140 160h80M140 190h48"></path></g></svg><span>PROJECT / 07</span></div>
+<div class="project-content">
+<p class="tag">AUTOMATION / PYTHON</p>
+<h3>Automatic Question Paper Generation</h3>
+<p>Desktop application that generates structured question papers automatically using predefined criteria and database-driven question selection.</p>
+<div class="chips"><span>Python</span><span>SQLite</span></div>
+</div>
+</article><article class="project reveal" data-category="ai">
+<div class="project-number">08</div><div aria-hidden="true" class="project-art art-7"><svg viewbox="0 0 360 250"><g fill="currentColor"><circle cx="65" cy="55" opacity="0.4" r="4"></circle><circle cx="102" cy="78" opacity="0.65" r="4"></circle><circle cx="89" cy="101" opacity="0.9" r="4"></circle><circle cx="76" cy="69" opacity="0.4" r="4"></circle><circle cx="113" cy="92" opacity="0.65" r="4"></circle><circle cx="100" cy="60" opacity="0.9" r="4"></circle><circle cx="87" cy="83" opacity="0.4" r="4"></circle><circle cx="74" cy="106" opacity="0.65" r="4"></circle><circle cx="111" cy="74" opacity="0.9" r="4"></circle><circle cx="98" cy="97" opacity="0.4" r="4"></circle><circle cx="85" cy="65" opacity="0.65" r="4"></circle><circle cx="72" cy="88" opacity="0.9" r="4"></circle><circle cx="230" cy="55" opacity="0.4" r="4"></circle><circle cx="267" cy="78" opacity="0.65" r="4"></circle><circle cx="254" cy="101" opacity="0.9" r="4"></circle><circle cx="241" cy="69" opacity="0.4" r="4"></circle><circle cx="278" cy="92" opacity="0.65" r="4"></circle><circle cx="265" cy="60" opacity="0.9" r="4"></circle><circle cx="252" cy="83" opacity="0.4" r="4"></circle><circle cx="239" cy="106" opacity="0.65" r="4"></circle><circle cx="276" cy="74" opacity="0.9" r="4"></circle><circle cx="263" cy="97" opacity="0.4" r="4"></circle><circle cx="250" cy="65" opacity="0.65" r="4"></circle><circle cx="237" cy="88" opacity="0.9" r="4"></circle><circle cx="140" cy="145" opacity="0.4" r="4"></circle><circle cx="177" cy="168" opacity="0.65" r="4"></circle><circle cx="164" cy="191" opacity="0.9" r="4"></circle><circle cx="151" cy="159" opacity="0.4" r="4"></circle><circle cx="188" cy="182" opacity="0.65" r="4"></circle><circle cx="175" cy="150" opacity="0.9" r="4"></circle><circle cx="162" cy="173" opacity="0.4" r="4"></circle><circle cx="149" cy="196" opacity="0.65" r="4"></circle><circle cx="186" cy="164" opacity="0.9" r="4"></circle><circle cx="173" cy="187" opacity="0.4" r="4"></circle><circle cx="160" cy="155" opacity="0.65" r="4"></circle><circle cx="147" cy="178" opacity="0.9" r="4"></circle></g><path d="M40 210V30M40 210h280" fill="none" stroke="currentColor"></path></svg><span>PROJECT / 08</span></div>
+<div class="project-content">
+<p class="tag">DATA SCIENCE</p>
+<h3>Clustering &amp; Classification Analysis</h3>
+<p>Applied Hierarchical Clustering and Linear Discriminant Analysis to real-world datasets, using preprocessing and feature analysis to improve classification performance.</p>
+<div class="chips"><span>Python</span><span>Scikit-learn</span><span>Pandas</span></div>
+</div>
+</article><article class="project reveal" data-category="web">
+<div class="project-number">09</div><div aria-hidden="true" class="project-art art-8"><svg viewbox="0 0 360 250"><g fill="currentColor"><rect height="8" width="8" x="110" y="55"></rect><rect height="8" width="8" x="110" y="105"></rect><rect height="8" width="8" x="110" y="115"></rect><rect height="8" width="8" x="110" y="125"></rect><rect height="8" width="8" x="110" y="175"></rect><rect height="8" width="8" x="110" y="185"></rect><rect height="8" width="8" x="130" y="65"></rect><rect height="8" width="8" x="130" y="75"></rect><rect height="8" width="8" x="130" y="85"></rect><rect height="8" width="8" x="130" y="135"></rect><rect height="8" width="8" x="130" y="145"></rect><rect height="8" width="8" x="130" y="155"></rect><rect height="8" width="8" x="140" y="55"></rect><rect height="8" width="8" x="140" y="85"></rect><rect height="8" width="8" x="140" y="115"></rect><rect height="8" width="8" x="140" y="125"></rect><rect height="8" width="8" x="140" y="155"></rect><rect height="8" width="8" x="140" y="185"></rect><rect height="8" width="8" x="150" y="65"></rect><rect height="8" width="8" x="150" y="85"></rect><rect height="8" width="8" x="150" y="115"></rect><rect height="8" width="8" x="150" y="135"></rect><rect height="8" width="8" x="150" y="155"></rect><rect height="8" width="8" x="150" y="185"></rect><rect height="8" width="8" x="160" y="55"></rect><rect height="8" width="8" x="160" y="75"></rect><rect height="8" width="8" x="160" y="105"></rect><rect height="8" width="8" x="160" y="125"></rect><rect height="8" width="8" x="160" y="145"></rect><rect height="8" width="8" x="160" y="175"></rect><rect height="8" width="8" x="170" y="65"></rect><rect height="8" width="8" x="170" y="75"></rect><rect height="8" width="8" x="170" y="105"></rect><rect height="8" width="8" x="170" y="135"></rect><rect height="8" width="8" x="170" y="145"></rect><rect height="8" width="8" x="170" y="175"></rect><rect height="8" width="8" x="180" y="55"></rect><rect height="8" width="8" x="180" y="105"></rect><rect height="8" width="8" x="180" y="115"></rect><rect height="8" width="8" x="180" y="125"></rect><rect height="8" width="8" x="180" y="175"></rect><rect height="8" width="8" x="180" y="185"></rect><rect height="8" width="8" x="200" y="65"></rect><rect height="8" width="8" x="200" y="75"></rect><rect height="8" width="8" x="200" y="85"></rect><rect height="8" width="8" x="200" y="135"></rect><rect height="8" width="8" x="200" y="145"></rect><rect height="8" width="8" x="200" y="155"></rect><rect height="8" width="8" x="210" y="55"></rect><rect height="8" width="8" x="210" y="85"></rect><rect height="8" width="8" x="210" y="115"></rect><rect height="8" width="8" x="210" y="125"></rect><rect height="8" width="8" x="210" y="155"></rect><rect height="8" width="8" x="210" y="185"></rect><rect height="8" width="8" x="220" y="65"></rect><rect height="8" width="8" x="220" y="85"></rect><rect height="8" width="8" x="220" y="115"></rect><rect height="8" width="8" x="220" y="135"></rect><rect height="8" width="8" x="220" y="155"></rect><rect height="8" width="8" x="220" y="185"></rect><rect height="8" width="8" x="230" y="55"></rect><rect height="8" width="8" x="230" y="75"></rect><rect height="8" width="8" x="230" y="105"></rect><rect height="8" width="8" x="230" y="125"></rect><rect height="8" width="8" x="230" y="145"></rect><rect height="8" width="8" x="230" y="175"></rect><rect height="8" width="8" x="240" y="65"></rect><rect height="8" width="8" x="240" y="75"></rect><rect height="8" width="8" x="240" y="105"></rect><rect height="8" width="8" x="240" y="135"></rect><rect height="8" width="8" x="240" y="145"></rect><rect height="8" width="8" x="240" y="175"></rect></g></svg><span>PROJECT / 09</span></div>
+<div class="project-content">
+<p class="tag">WEB DEVELOPMENT</p>
+<h3>QR Code Generator</h3>
+<p>Web-based QR Code Generator supporting dynamic user input and real-time QR generation.</p>
+<div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span></div>
+</div>
+</article></div></section>
+<section class="section" id="experience">
+<div class="section-head reveal">
+<p class="eyebrow">04 — EXPERIENCE</p>
+<h2>Where I've <span>worked.</span></h2>
+</div>
+<div class="timeline">
+<div class="timeline-item reveal">
+<span class="date">May 2025 — Aug 2025</span>
+<div><h3>Junior R&amp;D Engineer</h3><p class="company">SMACON Technologies</p>
+<p>Developed modules for a Laravel-based canteen management system; researched biometric fingerprint authentication; explored Microsoft Power Automate, Planner, SharePoint and Teams for workflow automation; and collaborated on testing, debugging, documentation and Git-based version control.</p></div>
+</div>
+<div class="timeline-item reveal">
+<span class="date">Dec 2021 — Apr 2022</span>
+<div><h3>Full Stack Development Trainee</h3><p class="company">DevTown</p>
+<p>Developed responsive web applications using HTML, CSS, JavaScript, Python and Django, while building mini full-stack projects with REST APIs and database integration.</p></div>
+</div>
+</div>
+</section>
+<section class="section education" id="education">
+<div class="section-head reveal">
+<p class="eyebrow">05 — EDUCATION</p>
+<h2>Learning that shaped<br/>my <span>technical foundation.</span></h2>
+</div>
+<div class="edu-grid reveal">
+<div class="edu-card"><span>2024 — 2026</span><h3>M.Tech in Computer Science</h3><p>Artificial Intelligence &amp; Software Engineering</p><b>CUSAT · CGPA 7.76</b></div>
+<div class="edu-card"><span>2019 — 2023</span><h3>B.Tech in Computer Science</h3><p>Computer Science Engineering</p><b>Thejus Engineering College · CGPA 6.80</b></div>
+<div class="edu-card"><span>Oct 2023 — May 2024</span><h3>Django Full Stack Development</h3><p>Python, Django, HTML, CSS, JavaScript, MySQL, REST APIs, authentication and deployment.</p><b>Certification</b></div>
+</div>
+</section>
+<section class="section contact" id="contact">
+<div class="contact-box reveal">
+<p class="eyebrow">06 — LET'S CONNECT</p>
+<h2>Have a role, project,<br/>or idea? <span>Let's talk.</span></h2>
+<p>I'm open to opportunities involving AI/ML, Python development, R&amp;D and full-stack software development.</p>
+<a class="btn primary" href="mailto:molhadassah@gmail.com">molhadassah@gmail.com ↗</a>
+<div class="contact-links">
+<a href="tel:+919037479476">+91 9037479476</a>
+<a href="https://github.com/HADASSAHMOL2024" rel="noopener noreferrer" target="_blank">GitHub ↗</a>
+<a href="https://linkedin.com/in/hadassah-mol-26525b194" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a>
+</div>
+</div>
+</section>
+</main>
+<footer><span>© 2026 Hadassah Mol Raju</span></footer>
+<div id="rover" aria-hidden="true"><svg viewBox="0 0 100 112" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="shell" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffffff"/><stop offset=".24" stop-color="#dce8ee"/><stop offset=".52" stop-color="#a0b1be"/><stop offset=".78" stop-color="#566878"/><stop offset="1" stop-color="#d2dce4"/></linearGradient>
+<linearGradient id="rim" x2="0.8" y2="1"><stop stop-color="#f5fcff"/><stop offset=".45" stop-color="#8198a8"/><stop offset="1" stop-color="#253745"/></linearGradient>
+<linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#284658"/><stop offset=".28" stop-color="#101d28"/><stop offset=".75" stop-color="#03070c"/><stop offset="1" stop-color="#172c39"/></linearGradient>
+<linearGradient id="joint" x2="1" y2="0"><stop stop-color="#24323d"/><stop offset=".45" stop-color="#8296a6"/><stop offset=".65" stop-color="#536775"/><stop offset="1" stop-color="#17232e"/></linearGradient>
+<radialGradient id="eye"><stop stop-color="#f2ffd9"/><stop offset=".5" stop-color="#c4ff9c"/><stop offset="1" stop-color="#78e84c"/></radialGradient>
+<radialGradient id="shadow"><stop stop-color="#000" stop-opacity=".65"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<filter id="eyeGlow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.5"/></filter>
+</defs>
+<ellipse cx="50" cy="106" rx="36" ry="5" fill="url(#shadow)"/>
+<g class="rover-body">
+<g class="leg left"><rect x="33" y="79" width="13" height="17" rx="6" fill="url(#joint)"/><rect x="27" y="92" width="21" height="10" rx="5" fill="url(#shell)" stroke="#546778" stroke-width=".7"/><path d="M30 97h15" stroke="#283b49" stroke-width="1" opacity=".6"/></g>
+<g class="leg right"><rect x="54" y="79" width="13" height="17" rx="6" fill="url(#joint)"/><rect x="52" y="92" width="21" height="10" rx="5" fill="url(#shell)" stroke="#546778" stroke-width=".7"/><path d="M55 97h15" stroke="#283b49" stroke-width="1" opacity=".6"/></g>
+<g class="arm left"><circle cx="25" cy="64" r="7" fill="url(#joint)"/><path d="M23 65Q14 68 17 80L20 84Q27 86 29 79L30 69Z" fill="url(#shell)" stroke="#596e7e" stroke-width=".7"/><path d="M18 77l9 2" stroke="#354b5a" stroke-width="1"/></g>
+<g class="arm right"><circle cx="75" cy="64" r="7" fill="url(#joint)"/><path d="M77 65Q86 68 83 80L80 84Q73 86 71 79L70 69Z" fill="url(#shell)" stroke="#596e7e" stroke-width=".7"/><path d="M82 77l-9 2" stroke="#354b5a" stroke-width="1"/></g>
+<rect x="43" y="49" width="14" height="12" rx="5" fill="url(#joint)"/>
+<path d="M29 61Q31 53 50 54Q69 53 71 61L68 80Q65 88 50 88Q35 88 32 80Z" fill="url(#shell)" stroke="#536b7b" stroke-width=".8"/>
+<path d="M34 62Q50 57 66 62" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.2"/>
+<rect x="38" y="65" width="24" height="14" rx="7" fill="url(#glass)" stroke="#617a8a" stroke-width=".8"/><rect x="44" y="70" width="12" height="3" rx="1.5" fill="#a4f67c"/><path d="M43 83h14" stroke="#526777" stroke-width=".7"/>
+<g class="rover-head">
+<path d="M50 11L52 6" stroke="url(#joint)" stroke-width="2.5"/><circle cx="52" cy="5" r="3" fill="#a4f67c"/>
+<rect x="7" y="26" width="10" height="23" rx="5" fill="url(#joint)"/><rect x="83" y="26" width="10" height="23" rx="5" fill="url(#joint)"/>
+<path d="M12 29Q12 9 50 9Q88 9 88 29V43Q87 61 50 61Q13 61 12 43Z" fill="url(#shell)" stroke="#6f8797" stroke-width=".8"/>
+<path d="M17 25Q20 14 50 13Q79 14 83 25" stroke="#fff" stroke-opacity=".85" stroke-width="1.7" fill="none"/>
+<rect x="18" y="18" width="64" height="36" rx="17" fill="url(#rim)"/>
+<rect x="20" y="20" width="60" height="32" rx="15" fill="url(#glass)" stroke="#0b1119" stroke-width="1"/>
+<path d="M25 28Q32 21 55 22L68 23Q46 24 29 32Z" fill="#c9eaff" opacity=".13"/>
+<g class="rover-eyes"><g fill="#a4f67c" opacity=".6" filter="url(#eyeGlow)"><ellipse cx="36" cy="36" rx="7" ry="9"/><ellipse cx="64" cy="36" rx="7" ry="9"/></g><ellipse cx="36" cy="36" rx="5.5" ry="7.5" fill="url(#eye)"/><ellipse cx="64" cy="36" rx="5.5" ry="7.5" fill="url(#eye)"/><circle cx="34.5" cy="33" r="1.4" fill="#fff"/><circle cx="62.5" cy="33" r="1.4" fill="#fff"/></g>
+<path d="M45 44Q50 49 55 44" fill="none" stroke="#a4f67c" stroke-width="1.5" stroke-linecap="round"/><path d="M29 44h5M66 44h5" stroke="#79d8ff" opacity=".5" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M24 55Q50 61 76 55" fill="none" stroke="#e5f4ff" stroke-opacity=".35" stroke-width=".8"/>
+</g></g></svg></div><button id="rover-toggle" type="button" aria-label="Hide portfolio companion" title="Hide portfolio companion">◎</button><script src="script.js"></script>
 </body>
 </html>
